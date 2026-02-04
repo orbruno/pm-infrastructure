@@ -1,0 +1,11 @@
+{
+  "name": "pm-infrastructure",
+  "version": "0.1.0",
+  "description": "Project Management infrastructure scaffolding for solo developers using SCRUM/Agile methodologies",
+  "author": {
+    "name": "Orlando Bruno",
+    "email": "orlando@example.com"
+  },
+  "keywords": ["project-management", "scrum", "agile", "solo-developer", "infrastructure", "scaffolding"],
+  "license": "MIT"
+}
